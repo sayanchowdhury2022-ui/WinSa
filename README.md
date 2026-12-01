@@ -1,16 +1,19 @@
 # WinSa
-**Personal archive and diary** · PRIMEX Studio
+
+**Personal archive and diary · PRIMEX Studio**
 
 [Open WinSa](https://winsa.chowdhurysayan2026.chatgpt.site)
 
-WinSa organizes personal notes, documents, and timeline records in a vault. Sign in with your own account to set up your archive. A public application link does not grant access to another user's vault.
+WinSa brings notes, documents, and timeline entries into an account-protected personal vault. Sign in with your own ChatGPT account to set up your archive. The public link opens the application, not a shared vault.
 
-## Design overview
+## Design decisions
 
-- **Selective disclosure.** Private previews limit the information shown in lists, and sensitive categories are not automatically shown in the timeline.
-- **Session controls.** Inactivity can return an open session to the lock screen.
-- **Backup and restore.** Encrypted backup is separate from restore, which is a deliberate action.
+| Problem | Design response |
+| :--- | :--- |
+| A list can reveal more than is needed to identify a record. | Optional private previews limit what appears in the list. Sensitive categories are excluded from automatic timeline display. |
+| A vault can be left open on an unattended device. | The inactivity setting can return the app to its lock screen. |
+| Opening a backup should not immediately replace existing records. | The workflow separates encrypted backup from the explicit restore action. |
 
-## Repository scope
+## Evaluation and scope
 
-This repository documents the application and links to the hosted service. It contains no vault contents, credentials, production configuration, or vault implementation. WinSa has not been independently security-audited. Use a strong, unique passphrase; use non-sensitive sample records when evaluating the application.
+Use sample records and a strong, unique passphrase when evaluating the hosted application. WinSa has not undergone an independent security audit. This repository is a design case study; it contains no vault contents, credentials, deployment configuration, or vault implementation.
