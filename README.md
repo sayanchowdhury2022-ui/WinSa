@@ -4,6 +4,8 @@
 
 [Open WinSa](https://winsa.chowdhurysayan2026.chatgpt.site)
 
+[Web source v10 (.zip)](winsa-v10-source.zip) · [What’s included and how to run the checks](SOURCE-RELEASE.md)
+
 WinSa brings notes, documents, and timeline entries into an account-protected personal vault. Sign in with your own ChatGPT account to set up your archive. The public link opens the application, not a shared vault.
 
 ## Design decisions
@@ -16,4 +18,4 @@ WinSa brings notes, documents, and timeline entries into an account-protected pe
 
 ## Evaluation and scope
 
-Use sample records and a strong, unique passphrase when evaluating the hosted application. WinSa has not undergone an independent security audit. This repository is a design case study; it contains no vault contents, credentials, deployment configuration, or vault implementation.
+Use sample records and a strong, unique passphrase when evaluating the hosted application. WinSa has not undergone an independent security audit. The design case study is browsable here. The v10 source ZIP separately includes the vault implementation. It contains no vault contents, credentials, or live deployment bindings.
